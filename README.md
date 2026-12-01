@@ -53,6 +53,8 @@ Your page should show Hello and a form with Username, Password and a Login butto
 
 Question 1: type anything in the boxes and click Login. What happens to the page and to what you typed? (Look at the address bar too.)
 
+The page reloads, and both text boxes are cleared. The address bar stays the same because the inputs do not have `name` attributes, so the form does not add query parameters.
+
 Commit: `Part 1: login app`
 
 ---
