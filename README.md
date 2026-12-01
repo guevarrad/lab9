@@ -95,6 +95,8 @@ Save. You should see only the form.
 
 Question 2: what did you see with `true`? With `false`? Why does `renderCondition()` need curly braces around it in `App`?
 
+With `true`, the page showed only "Hello". With `false`, the page showed only the login form. `renderCondition()` needs curly braces in `App` because JavaScript expressions inside JSX must be wrapped in `{ }`; this tells React to evaluate and render the function's return value.
+
 Commit: `Part 2: if/else`
 
 ---
