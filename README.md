@@ -149,6 +149,8 @@ The page should look the same.
 
 Question 3: `App` uses `Login`, and `Login` uses `Input`. What props does each `Input` get? Where in the page does each one end up?
 
+The text `Input` gets `type="text"` and `placeholder="Username"`. The password `Input` gets `type="password"` and `placeholder="Password"`. The first input is rendered as the username box, and the second is rendered as the password box inside the login form.
+
 Commit: `Part 3: Login and Input components`
 
 ---
